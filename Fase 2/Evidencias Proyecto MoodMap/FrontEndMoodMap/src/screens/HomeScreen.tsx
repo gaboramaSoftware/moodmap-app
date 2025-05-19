@@ -1,5 +1,5 @@
 import React, { useContext } from 'react';
-import { View, Text, TouchableOpacity, ImageBackground } from 'react-native';
+import { View, Text, TouchableOpacity } from 'react-native';
 import { useNavigation, NavigationProp } from '@react-navigation/native';
 import { Ionicons } from '@expo/vector-icons';
 import { styles } from '../styles/homeStyles';
@@ -36,48 +36,22 @@ export default function HomeScreen() {
           )}
         </View>
 
-        {/* Cards */}
+        {/* Cards sin imágenes */}
         <View style={styles.content}>
           <TouchableOpacity
             style={styles.card}
             onPress={() => navigation.navigate('Reportes')}
           >
-            <ImageBackground
-              source={require('../../assets/fondo1.png')}
-              style={styles.cardBackground}
-              imageStyle={styles.cardImage}
-            >
-              <Text style={styles.cardTitle}>Diario Personal</Text>
-              <Ionicons name="leaf-outline" size={40} color="#ffffff99" style={styles.cardIcon} />
-            </ImageBackground>
+            <Text style={styles.cardTitle}>Diario Personal</Text>
+            <Ionicons name="leaf-outline" size={40} color="#2D2D2D" style={styles.cardIcon} />
           </TouchableOpacity>
 
           <TouchableOpacity
             style={styles.card}
             onPress={() => navigation.navigate('ChatAi')}
           >
-            <ImageBackground
-              source={require('../../assets/fondo2.png')}
-              style={styles.cardBackground}
-              imageStyle={styles.cardImage}
-            >
-              <Text style={styles.cardTitle}>Chat Bot</Text>
-              <Ionicons name="chatbubbles-outline" size={40} color="#ffffff99" style={styles.cardIcon} />
-            </ImageBackground>
-          </TouchableOpacity>
-
-          <TouchableOpacity
-            style={styles.card}
-            onPress={() => navigation.navigate('Exercises')}
-          >
-            <ImageBackground
-              source={require('../../assets/fondo3.png')}
-              style={styles.cardBackground}
-              imageStyle={styles.cardImage}
-            >
-              <Text style={styles.cardTitle}>Tipos de Ejercicios</Text>
-              <Ionicons name="fitness-outline" size={40} color="#ffffff99" style={styles.cardIcon} />
-            </ImageBackground>
+            <Text style={styles.cardTitle}>Chat Bot</Text>
+            <Ionicons name="chatbubbles-outline" size={40} color="#2D2D2D" style={styles.cardIcon} />
           </TouchableOpacity>
         </View>
 

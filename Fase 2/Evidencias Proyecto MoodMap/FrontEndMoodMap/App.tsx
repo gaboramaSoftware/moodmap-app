@@ -10,7 +10,7 @@ import ForgotPasswordScreen from './src/screens/ForgotPasswordScreen';
 import HomeScreen from './src/screens/HomeScreen';
 import ChatScreen from './src/screens/ChatScreen';
 import UpdateProfileScreen from 'src/screens/UpdateProfileScreen';
-import ExercisesScreen from './src/screens/ExercisesScreen';
+//import ExercisesScreen from './src/screens/ExercisesScreen';
 import AjusteScreen from 'src/screens/AjusteScreen';
 import ReportScreen from 'src/screens/ReportScreen';
 import MoodTrackerScreen from 'src/screens/MoodtrackerScreen';
@@ -51,11 +51,6 @@ function AppStack() {
         component={UpdateProfileScreen} 
         options={{ headerShown: false }}
       />
-      <Stack.Screen 
-          name="Exercises" 
-          component={ExercisesScreen} 
-          options={{ headerShown: false }} 
-        />
       <Stack.Screen 
           name="Ajustes" 
           component={AjusteScreen} 
