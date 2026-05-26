@@ -1,0 +1,36 @@
+# ── Secretos y entorno ────────────────────────────────────────
+.env
+.env.local
+.env.*.local
+
+# ── Maven (Java build output) ─────────────────────────────────
+**/target/
+*.class
+*.jar
+*.war
+
+# ── Node / npm ────────────────────────────────────────────────
+node_modules/
+**/node_modules/
+npm-debug.log*
+yarn-error.log
+
+# ── Expo / React Native ───────────────────────────────────────
+dist/
+.expo/
+*.apk
+*.aab
+*.ipa
+
+# ── Nix ───────────────────────────────────────────────────────
+result
+result-*
+
+# ── IDEs ──────────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+
+# ── Sistema operativo ─────────────────────────────────────────
+.DS_Store
+Thumbs.db
